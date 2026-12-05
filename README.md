@@ -6,5 +6,7 @@
 <a href="20.py">20.CRUD API with sqlalchemy</a><br>
 <a href="21.py">21.Async/await</a><br>
 <a href="22.py">22.Authentication and JWT(JSON web token)</a><br>
+<a href="23.py">23.OAuth2 with JWT and Password Hashing</a><br>
+<a href="24.py">24.File Uploading and serving static files</a><br>
 
 
