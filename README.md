@@ -8,6 +8,6 @@
 <a href="22.py">22.Authentication and JWT(JSON web token)</a><br>
 <a href="23.py">23.OAuth2 with JWT and Password Hashing</a><br>
 <a href="24.py">24.File Uploading and serving static files</a><br>
-<a href="25(2).py">25.CORS handling</a><br>
+<a href="25.py">25.CORS handling</a><br>
 
 
