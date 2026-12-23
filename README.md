@@ -10,6 +10,7 @@
 <a href="24.py">24.File Uploading and serving static files</a><br>
 <a href="25.py">25.CORS handling</a><br>
 <a href="26.py">26.Using Environment variables and managing the configuration with config.py (<a href="config.py">)><br>
-<a href="27.py">27.Testing our api (<a href="APItesting.py">APItesting.py)using pytest (<a href="test_api.py" test_api.py</a>)></a><br>
+<a href="test_api.py">Testing our api (<a href="APItesting.py">APItesting.py)using pytest (<a href="test_api.py" test_api.py</a>)></a><br>
+<a href="27.py">27.third party api integration usin ]g requests</a>
 
 
